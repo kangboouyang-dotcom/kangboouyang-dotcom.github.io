@@ -22,6 +22,9 @@
       },
       "hasPart": [
         {
+          "@id": "https://kangboouyang-dotcom.github.io/#odd-recurrence"
+        },
+        {
           "@id": "https://kangboouyang-dotcom.github.io/#waist"
         },
         {
@@ -80,6 +83,47 @@
         "Mean dimension",
         "Additive combinatorics"
       ]
+    },
+    {
+      "@id": "https://kangboouyang-dotcom.github.io/#odd-recurrence",
+      "@type": [
+        "Chapter",
+        "ScholarlyArticle"
+      ],
+      "headline": "Multiple odd recurrence without commutativity",
+      "name": "Multiple odd recurrence without commutativity",
+      "inLanguage": "en",
+      "author": [
+        {
+          "@id": "https://kangboouyang-dotcom.github.io/#profile"
+        },
+        {
+          "@type": "Person",
+          "name": "Jiahao Qiu"
+        },
+        {
+          "@type": "Person",
+          "name": "Rongzhong Xiao"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiangdong Ye"
+        }
+      ],
+      "creativeWorkStatus": "Accepted for publication",
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Perspectives on Ergodic Theory and Its Interactions – In Honor of Vitaly Bergelson",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Birkhäuser"
+        },
+        "isPartOf": {
+          "@type": "BookSeries",
+          "name": "Trends in Mathematics",
+          "url": "https://link.springer.com/series/4961"
+        }
+      }
     },
     {
       "@id": "https://kangboouyang-dotcom.github.io/#waist",
@@ -794,6 +838,24 @@ dialog .toast{position:absolute;bottom:20%}
  h1{font-size:10.5vw}
  .mail-line{font-size:.93rem}
 }
+.forthcoming{color:var(--blue);font-size:.87rem;margin-top:5px;font-weight:700}
+.volume{font-size:.93rem;color:var(--muted);margin-top:7px;text-wrap:pretty}
+.volume em{color:var(--body);font:italic 1.02rem/1.55 Georgia,serif}
+.volume+.meta{margin-top:4px}
+.tabs{flex-wrap:wrap;row-gap:4px}
+@media(max-width:1140px){.forthcoming{font-size:.815rem}}
+@media(max-width:760px){.forthcoming{margin:0 0 5px;font-size:.905rem}.tabs{gap:clamp(12px,3.5vw,24px)}}
+@media(max-width:540px){
+ .tabs{justify-content:space-between;column-gap:6px}
+ .tabs button{gap:4px;font-size:.89rem}
+ .tabs small{font-size:.76rem;min-width:1.25em;padding:0 .18em}
+}
+@media(max-width:420px){
+ [data-lang=en] .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
+ [data-lang=en] .tabs button{justify-content:flex-start;gap:8px;padding:6px 0}
+ [data-lang=en] .tabs button[aria-pressed=true]{border-color:var(--blue)}
+}
+@media(max-width:350px){.tabs button{gap:3px;font-size:.85rem}.tabs small{font-size:.75rem}}
 @media (prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::after{transition:none!important}}
 @media print{
  header,figure,.search,.tabs,.copy-email,.summary,.divider,.cite,.bib-all,footer,dialog{display:none}
@@ -868,13 +930,33 @@ dialog .toast{position:absolute;bottom:20%}
     <kbd>/</kbd><button type="button" id="clear" hidden aria-label="Clear search"><svg class="icon"><use href="#i-x"/></svg></button>
    </div>
    <div class="tabs" role="group" aria-label="Paper type">
-     <button type="button" data-kind="all" aria-pressed="true"><span lang="en">All</span><span lang="zh-CN">全部</span> <small>11</small></button>
+     <button type="button" data-kind="all" aria-pressed="true"><span lang="en">All</span><span lang="zh-CN">全部</span> <small>12</small></button>
      <button type="button" data-kind="published" aria-pressed="false"><span lang="en">Published</span><span lang="zh-CN">已发表</span> <small>4</small></button>
+     <button type="button" data-kind="accepted" aria-pressed="false"><span lang="en">Accepted</span><span lang="zh-CN">已接收</span> <small>1</small></button>
      <button type="button" data-kind="preprints" aria-pressed="false"><span lang="en">Preprints</span><span lang="zh-CN">预印本</span> <small>7</small></button>
    </div>
   </div>
   <span role="status" id="result" class="sr"></span>
-  <div id="papers"><article class="paper" id="waist" data-type="preprints" data-alias="">
+  <div id="papers"><article class="paper" id="odd-recurrence" data-type="accepted" data-alias="forthcoming in press book chapter to appear 已接收 待刊 论文集 多重回复 非交换">
+      <div class="forthcoming"><span lang="en">Accepted</span><span lang="zh-CN">已接收</span></div>
+      <div class="paper-main">
+        <h3 lang="en"><span class="paper-title">Multiple odd recurrence without commutativity</span></h3>
+        <div class="authors" lang="en"><strong>Kangbo&nbsp;Ouyang</strong>, Jiahao&nbsp;Qiu, Rongzhong&nbsp;Xiao, Xiangdong&nbsp;Ye</div>
+        <div class="volume"><span lang="en">To appear in </span><span lang="zh-CN">将收录于 </span><em lang="en">Perspectives on Ergodic Theory and Its Interactions – In Honor of Vitaly Bergelson</em></div>
+        <div class="meta"><span lang="en-US">Trends in Mathematics <span class="sep">·</span> Birkhäuser</span><span class="divider"></span><button type="button" class="summary" aria-controls="odd-recurrence-summary" aria-expanded="false"><span lang="en">Summary</span><span lang="zh-CN">简介</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></div>
+      </div>
+      <div class="actions"><a class="act series" href="https://link.springer.com/series/4961" target="_blank" rel="noopener noreferrer" title="Birkhäuser · Trends in Mathematics"><span lang="en">Book series</span><span lang="zh-CN">丛书主页</span></a><button class="act cite" type="button" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg><span lang="en">Cite</span><span lang="zh-CN">引用</span></button></div>
+      <div class="abstract" id="odd-recurrence-summary" hidden><span lang="en">We prove multiple recurrence in prescribed residue classes for products of minimal systems under a joint spectral independence condition. We also establish polynomial recurrence for two transformations that need not commute, assuming the corresponding powers are minimal.</span><span lang="zh-CN">在联合谱独立性条件下，我们证明了极小系统的乘积在指定剩余类中的多重回复定理。对于两个不要求交换的变换，在相应幂次均极小的条件下，我们还证明了指定剩余类中的多项式回复定理。</span></div>
+      <template class="bib">@incollection&#123;OuyangQiuXiaoYeOddRecurrence,
+  author = &#123;Ouyang, Kangbo and Qiu, Jiahao and Xiao, Rongzhong and Ye, Xiangdong&#125;,
+  title = &#123;&#123;Multiple odd recurrence without commutativity&#125;&#125;,
+  booktitle = &#123;&#123;Perspectives on Ergodic Theory and Its Interactions -- In Honor of Vitaly Bergelson&#125;&#125;,
+  series = &#123;Trends in Mathematics&#125;,
+  publisher = &#123;Birkh&#123;\"a&#125;user&#125;,
+  year = &#123;to appear&#125;
+&#125;</template>
+    </article>
+    <article class="paper" id="waist" data-type="preprints" data-alias="">
       <time>2026</time>
       <div class="paper-main">
         <h3 lang="en"><a class="paper-link" href="https://arxiv.org/abs/2611.22390" target="_blank" rel="noopener noreferrer" title="2611.22390">Waist inequality and a Hurewicz-type theorem for mean dimension</a></h3>
@@ -1086,7 +1168,7 @@ dialog .toast{position:absolute;bottom:20%}
 &#125;</template>
     </article></div>
   <div id="empty" hidden><p><span lang="en">No papers match these filters.</span><span lang="zh-CN">没有符合条件的论文。</span></p><button type="button" id="reset"><span lang="en">Show all papers</span><span lang="zh-CN">显示全部论文</span></button></div>
-  <a class="bib-all" href="data:application/x-bibtex;base64,QG1pc2N7SHVvMjAyNldhaXN0LAogIGF1dGhvciA9IHtIdW8sIFFpYW5nIGFuZCBPdXlhbmcsIEthbmdibyBhbmQgU2hpLCBSdXhpIGFuZCBUc3VrYW1vdG8sIE1hc2FraX0sCiAgdGl0bGUgPSB7e1dhaXN0IGluZXF1YWxpdHkgYW5kIGEgSHVyZXdpY3otdHlwZSB0aGVvcmVtIGZvciBtZWFuIGRpbWVuc2lvbn19LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MTEuMjIzOTB9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLkRTfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMjIzOTB9Cn0KCkBtaXNje0d1dG1hbjIwMjZCZWJ1dG92LAogIGF1dGhvciA9IHtHdXRtYW4sIFlvbmF0YW4gYW5kIEh1bywgUWlhbmcgYW5kIE91eWFuZywgS2FuZ2JvfSwKICB0aXRsZSA9IHt7QSBMaXBzY2hpdHogcmVmaW5lbWVudCBvZiB0aGUgQmVidXRvdi1LYWt1dGFuaSBkeW5hbWljYWwgZW1iZWRkaW5nIHRoZW9yZW0gZm9yIGNvbm5lY3RlZCBMaWUgZ3JvdXAgYWN0aW9uc319LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MTAuMTMwOTF9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLkRTfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTAuMTMwOTF9Cn0KCkBtaXNje0h1bzIwMjZDaG93bGEsCiAgYXV0aG9yID0ge0h1bywgUWlhbmcgYW5kIExpYW4sIFpoZW5neGluZyBhbmQgT3V5YW5nLCBLYW5nYm99LAogIHRpdGxlID0ge3tPZGQgb3JkZXIgY2FzZXMgb2YgQ2hvd2xhJ3MgYXZlcmFnZXMgb3ZlciBhcmJpdHJhcnkgcmVjdGFuZ2xlc319LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MTAuMTI4Njl9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLk5UfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTAuMTI4Njl9Cn0KCkBhcnRpY2xle0d1bzIwMjZGcmFjdGFsLAogIGF1dGhvciA9IHtHdW8sIFpodW93ZW4gYW5kIE91eWFuZywgS2FuZ2JvIGFuZCBRaXUsIEppYWhhbyBhbmQgWmhhbmcsIFNodWhhb30sCiAgdGl0bGUgPSB7e0ZyYWN0YWwgdHJhbnNmZXJlbmNlIHByaW5jaXBsZXMgZm9yIHN1YnNldHMgb2YgJFxtYXRoYmJ7Tn1eZCQgb2YgcG9zaXRpdmUgZGVuc2l0eX19LAogIGpvdXJuYWwgPSB7TWF0aGVtYXRpc2NoZSBBbm5hbGVufSwKICB5ZWFyID0gezIwMjZ9LAogIHZvbHVtZSA9IHszOTZ9LAogIHBhZ2VzID0gezQ5fSwKICBkb2kgPSB7MTAuMTAwNy9zMDAyMDgtMDI2LTAzNTg5LTB9Cn0KCkBtaXNje091eWFuZzIwMjZOaWxyb3RhdGlvbnMsCiAgYXV0aG9yID0ge091eWFuZywgS2FuZ2JvIGFuZCBRaXUsIEppYWhhbyBhbmQgWWUsIFhpYW5nZG9uZ30sCiAgdGl0bGUgPSB7e0Nvbm5lY3RlZG5lc3Mgb2YgcG9seW5vbWlhbCBkaWFnb25hbCBvcmJpdCBjbG9zdXJlcyBmb3IgbWluaW1hbCBuaWxyb3RhdGlvbnMgYW5kIGFwcGxpY2F0aW9uc319LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MDguMjI1MDh9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLkRTfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDguMjI1MDh9Cn0KCkBtaXNje0xpMjAyNk51bGwsCiAgYXV0aG9yID0ge0xpLCBKaWUgYW5kIE91eWFuZywgS2FuZ2JvfSwKICB0aXRsZSA9IHt7TWF4aW1hbCBwYXR0ZXJuIGNvbXBsZXhpdHkgYW5kIHN0cnVjdHVyZSBvZiBudWxsIHN5c3RlbXN9fSwKICB5ZWFyID0gezIwMjZ9LAogIGVwcmludCA9IHsyNjA4LjA2MTAzfSwKICBhcmNoaXZlUHJlZml4ID0ge2FyWGl2fSwKICBwcmltYXJ5Q2xhc3MgPSB7bWF0aC5EU30sCiAgdXJsID0ge2h0dHBzOi8vYXJ4aXYub3JnL2Ficy8yNjA4LjA2MTAzfQp9CgpAbWlzY3tPdXlhbmcyMDI2Q29ycmVsYXRpb24sCiAgYXV0aG9yID0ge091eWFuZywgS2FuZ2JvIGFuZCBRaXUsIEppYWhhbyBhbmQgWWUsIFhpYW5nZG9uZ30sCiAgdGl0bGUgPSB7e1plcm8tVGhyZXNob2xkIERpc2NyZXBhbmNpZXMgZm9yIE11bHRpcGxlIENvcnJlbGF0aW9uIFNlcXVlbmNlc319LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MDYuMjU1ODF9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLkRTfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDYuMjU1ODF9Cn0KCkBtaXNje091eWFuZzIwMjZIYXJkeSwKICBhdXRob3IgPSB7T3V5YW5nLCBLYW5nYm8gYW5kIFJvZHJ7XCdpfWd1ZXotTWFydHtcJ2l9biwgU2F7XCd1fWwgYW5kIFh1LCBMZWl5ZSBhbmQgWmhhbmcsIFNodWhhb30sCiAgdGl0bGUgPSB7e0RpZmZlcmVuY2UtU2V0IFJlY3VycmVuY2UgQWxvbmcgSGFyZHktRmllbGQgU2VxdWVuY2VzfX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYwNS4xNzUyOX0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguTlR9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYwNS4xNzUyOX0KfQoKQGFydGljbGV7TGluMjAyNlBpc3lzdGVtcywKICBhdXRob3IgPSB7TGluLCBaaWppZSBhbmQgT3V5YW5nLCBLYW5nYm99LAogIHRpdGxlID0ge3tNaW5pbWFsIFBJLXN5c3RlbXMgd2l0aCBhbGwgcG9pbnRzIG11bHRpcGx5IG1pbmltYWx9fSwKICBqb3VybmFsID0ge05vbmxpbmVhcml0eX0sCiAgeWVhciA9IHsyMDI2fSwKICB2b2x1bWUgPSB7Mzl9LAogIG51bWJlciA9IHszfSwKICBwYWdlcyA9IHswMzUwMTB9LAogIGRvaSA9IHsxMC4xMDg4LzEzNjEtNjU0NC9hZTQ5ZDR9Cn0KCkBhcnRpY2xle091eWFuZzIwMjZDZm5pbCwKICBhdXRob3IgPSB7T3V5YW5nLCBLYW5nYm8gYW5kIFd1LCBRaW5xaX0sCiAgdGl0bGUgPSB7e0NGLU5pbCBzeXN0ZW1zIGFuZCBjb252ZXJnZW5jZSBvZiB0d28tZGltZW5zaW9uYWwgZXJnb2RpYyBhdmVyYWdlc319LAogIGpvdXJuYWwgPSB7RGlzY3JldGUgYW5kIENvbnRpbnVvdXMgRHluYW1pY2FsIFN5c3RlbXN9LAogIHllYXIgPSB7MjAyNn0sCiAgdm9sdW1lID0gezQ5fSwKICBwYWdlcyA9IHszMTEtLTMzOX0sCiAgZG9pID0gezEwLjM5MzQvZGNkcy4yMDI1MTcwfQp9CgpAYXJ0aWNsZXtMaW4yMDI1U3Vic2hpZnRzLAogIGF1dGhvciA9IHtMaW4sIFppamllIGFuZCBPdXlhbmcsIEthbmdib30sCiAgdGl0bGUgPSB7e1N1YnNoaWZ0cyBvbiBvcGVuIHByb3hpbWFsIGV4dGVuc2lvbnN9fSwKICBqb3VybmFsID0ge0Rpc2NyZXRlIGFuZCBDb250aW51b3VzIER5bmFtaWNhbCBTeXN0ZW1zfSwKICB5ZWFyID0gezIwMjV9LAogIHZvbHVtZSA9IHs0NX0sCiAgbnVtYmVyID0gezh9LAogIHBhZ2VzID0gezI1NjYtLTI1OTB9LAogIGRvaSA9IHsxMC4zOTM0L2RjZHMuMjAyNDE3Nn0KfQo=" download="Kangbo-Ouyang.bib"><svg class="icon"><use href="#i-file"/></svg><span lang="en">Download all citations (.bib)</span><span lang="zh-CN">下载全部论文的 BibTeX（.bib）</span></a>
+  <a class="bib-all" href="data:application/x-bibtex;base64,QGluY29sbGVjdGlvbntPdXlhbmdRaXVYaWFvWWVPZGRSZWN1cnJlbmNlLAogIGF1dGhvciA9IHtPdXlhbmcsIEthbmdibyBhbmQgUWl1LCBKaWFoYW8gYW5kIFhpYW8sIFJvbmd6aG9uZyBhbmQgWWUsIFhpYW5nZG9uZ30sCiAgdGl0bGUgPSB7e011bHRpcGxlIG9kZCByZWN1cnJlbmNlIHdpdGhvdXQgY29tbXV0YXRpdml0eX19LAogIGJvb2t0aXRsZSA9IHt7UGVyc3BlY3RpdmVzIG9uIEVyZ29kaWMgVGhlb3J5IGFuZCBJdHMgSW50ZXJhY3Rpb25zIC0tIEluIEhvbm9yIG9mIFZpdGFseSBCZXJnZWxzb259fSwKICBzZXJpZXMgPSB7VHJlbmRzIGluIE1hdGhlbWF0aWNzfSwKICBwdWJsaXNoZXIgPSB7Qmlya2h7XCJhfXVzZXJ9LAogIHllYXIgPSB7dG8gYXBwZWFyfQp9CgpAbWlzY3tIdW8yMDI2V2Fpc3QsCiAgYXV0aG9yID0ge0h1bywgUWlhbmcgYW5kIE91eWFuZywgS2FuZ2JvIGFuZCBTaGksIFJ1eGkgYW5kIFRzdWthbW90bywgTWFzYWtpfSwKICB0aXRsZSA9IHt7V2Fpc3QgaW5lcXVhbGl0eSBhbmQgYSBIdXJld2ljei10eXBlIHRoZW9yZW0gZm9yIG1lYW4gZGltZW5zaW9ufX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYxMS4yMjM5MH0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguRFN9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYxMS4yMjM5MH0KfQoKQG1pc2N7R3V0bWFuMjAyNkJlYnV0b3YsCiAgYXV0aG9yID0ge0d1dG1hbiwgWW9uYXRhbiBhbmQgSHVvLCBRaWFuZyBhbmQgT3V5YW5nLCBLYW5nYm99LAogIHRpdGxlID0ge3tBIExpcHNjaGl0eiByZWZpbmVtZW50IG9mIHRoZSBCZWJ1dG92LUtha3V0YW5pIGR5bmFtaWNhbCBlbWJlZGRpbmcgdGhlb3JlbSBmb3IgY29ubmVjdGVkIExpZSBncm91cCBhY3Rpb25zfX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYxMC4xMzA5MX0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguRFN9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYxMC4xMzA5MX0KfQoKQG1pc2N7SHVvMjAyNkNob3dsYSwKICBhdXRob3IgPSB7SHVvLCBRaWFuZyBhbmQgTGlhbiwgWmhlbmd4aW5nIGFuZCBPdXlhbmcsIEthbmdib30sCiAgdGl0bGUgPSB7e09kZCBvcmRlciBjYXNlcyBvZiBDaG93bGEncyBhdmVyYWdlcyBvdmVyIGFyYml0cmFyeSByZWN0YW5nbGVzfX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYxMC4xMjg2OX0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguTlR9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYxMC4xMjg2OX0KfQoKQGFydGljbGV7R3VvMjAyNkZyYWN0YWwsCiAgYXV0aG9yID0ge0d1bywgWmh1b3dlbiBhbmQgT3V5YW5nLCBLYW5nYm8gYW5kIFFpdSwgSmlhaGFvIGFuZCBaaGFuZywgU2h1aGFvfSwKICB0aXRsZSA9IHt7RnJhY3RhbCB0cmFuc2ZlcmVuY2UgcHJpbmNpcGxlcyBmb3Igc3Vic2V0cyBvZiAkXG1hdGhiYntOfV5kJCBvZiBwb3NpdGl2ZSBkZW5zaXR5fX0sCiAgam91cm5hbCA9IHtNYXRoZW1hdGlzY2hlIEFubmFsZW59LAogIHllYXIgPSB7MjAyNn0sCiAgdm9sdW1lID0gezM5Nn0sCiAgcGFnZXMgPSB7NDl9LAogIGRvaSA9IHsxMC4xMDA3L3MwMDIwOC0wMjYtMDM1ODktMH0KfQoKQG1pc2N7T3V5YW5nMjAyNk5pbHJvdGF0aW9ucywKICBhdXRob3IgPSB7T3V5YW5nLCBLYW5nYm8gYW5kIFFpdSwgSmlhaGFvIGFuZCBZZSwgWGlhbmdkb25nfSwKICB0aXRsZSA9IHt7Q29ubmVjdGVkbmVzcyBvZiBwb2x5bm9taWFsIGRpYWdvbmFsIG9yYml0IGNsb3N1cmVzIGZvciBtaW5pbWFsIG5pbHJvdGF0aW9ucyBhbmQgYXBwbGljYXRpb25zfX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYwOC4yMjUwOH0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguRFN9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYwOC4yMjUwOH0KfQoKQG1pc2N7TGkyMDI2TnVsbCwKICBhdXRob3IgPSB7TGksIEppZSBhbmQgT3V5YW5nLCBLYW5nYm99LAogIHRpdGxlID0ge3tNYXhpbWFsIHBhdHRlcm4gY29tcGxleGl0eSBhbmQgc3RydWN0dXJlIG9mIG51bGwgc3lzdGVtc319LAogIHllYXIgPSB7MjAyNn0sCiAgZXByaW50ID0gezI2MDguMDYxMDN9LAogIGFyY2hpdmVQcmVmaXggPSB7YXJYaXZ9LAogIHByaW1hcnlDbGFzcyA9IHttYXRoLkRTfSwKICB1cmwgPSB7aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDguMDYxMDN9Cn0KCkBtaXNje091eWFuZzIwMjZDb3JyZWxhdGlvbiwKICBhdXRob3IgPSB7T3V5YW5nLCBLYW5nYm8gYW5kIFFpdSwgSmlhaGFvIGFuZCBZZSwgWGlhbmdkb25nfSwKICB0aXRsZSA9IHt7WmVyby1UaHJlc2hvbGQgRGlzY3JlcGFuY2llcyBmb3IgTXVsdGlwbGUgQ29ycmVsYXRpb24gU2VxdWVuY2VzfX0sCiAgeWVhciA9IHsyMDI2fSwKICBlcHJpbnQgPSB7MjYwNi4yNTU4MX0sCiAgYXJjaGl2ZVByZWZpeCA9IHthclhpdn0sCiAgcHJpbWFyeUNsYXNzID0ge21hdGguRFN9LAogIHVybCA9IHtodHRwczovL2FyeGl2Lm9yZy9hYnMvMjYwNi4yNTU4MX0KfQoKQG1pc2N7T3V5YW5nMjAyNkhhcmR5LAogIGF1dGhvciA9IHtPdXlhbmcsIEthbmdibyBhbmQgUm9kcntcJ2l9Z3Vlei1NYXJ0e1wnaX1uLCBTYXtcJ3V9bCBhbmQgWHUsIExlaXllIGFuZCBaaGFuZywgU2h1aGFvfSwKICB0aXRsZSA9IHt7RGlmZmVyZW5jZS1TZXQgUmVjdXJyZW5jZSBBbG9uZyBIYXJkeS1GaWVsZCBTZXF1ZW5jZXN9fSwKICB5ZWFyID0gezIwMjZ9LAogIGVwcmludCA9IHsyNjA1LjE3NTI5fSwKICBhcmNoaXZlUHJlZml4ID0ge2FyWGl2fSwKICBwcmltYXJ5Q2xhc3MgPSB7bWF0aC5OVH0sCiAgdXJsID0ge2h0dHBzOi8vYXJ4aXYub3JnL2Ficy8yNjA1LjE3NTI5fQp9CgpAYXJ0aWNsZXtMaW4yMDI2UGlzeXN0ZW1zLAogIGF1dGhvciA9IHtMaW4sIFppamllIGFuZCBPdXlhbmcsIEthbmdib30sCiAgdGl0bGUgPSB7e01pbmltYWwgUEktc3lzdGVtcyB3aXRoIGFsbCBwb2ludHMgbXVsdGlwbHkgbWluaW1hbH19LAogIGpvdXJuYWwgPSB7Tm9ubGluZWFyaXR5fSwKICB5ZWFyID0gezIwMjZ9LAogIHZvbHVtZSA9IHszOX0sCiAgbnVtYmVyID0gezN9LAogIHBhZ2VzID0gezAzNTAxMH0sCiAgZG9pID0gezEwLjEwODgvMTM2MS02NTQ0L2FlNDlkNH0KfQoKQGFydGljbGV7T3V5YW5nMjAyNkNmbmlsLAogIGF1dGhvciA9IHtPdXlhbmcsIEthbmdibyBhbmQgV3UsIFFpbnFpfSwKICB0aXRsZSA9IHt7Q0YtTmlsIHN5c3RlbXMgYW5kIGNvbnZlcmdlbmNlIG9mIHR3by1kaW1lbnNpb25hbCBlcmdvZGljIGF2ZXJhZ2VzfX0sCiAgam91cm5hbCA9IHtEaXNjcmV0ZSBhbmQgQ29udGludW91cyBEeW5hbWljYWwgU3lzdGVtc30sCiAgeWVhciA9IHsyMDI2fSwKICB2b2x1bWUgPSB7NDl9LAogIHBhZ2VzID0gezMxMS0tMzM5fSwKICBkb2kgPSB7MTAuMzkzNC9kY2RzLjIwMjUxNzB9Cn0KCkBhcnRpY2xle0xpbjIwMjVTdWJzaGlmdHMsCiAgYXV0aG9yID0ge0xpbiwgWmlqaWUgYW5kIE91eWFuZywgS2FuZ2JvfSwKICB0aXRsZSA9IHt7U3Vic2hpZnRzIG9uIG9wZW4gcHJveGltYWwgZXh0ZW5zaW9uc319LAogIGpvdXJuYWwgPSB7RGlzY3JldGUgYW5kIENvbnRpbnVvdXMgRHluYW1pY2FsIFN5c3RlbXN9LAogIHllYXIgPSB7MjAyNX0sCiAgdm9sdW1lID0gezQ1fSwKICBudW1iZXIgPSB7OH0sCiAgcGFnZXMgPSB7MjU2Ni0tMjU5MH0sCiAgZG9pID0gezEwLjM5MzQvZGNkcy4yMDI0MTc2fQp9Cg==" download="Kangbo-Ouyang.bib"><svg class="icon"><use href="#i-file"/></svg><span lang="en">Download all citations (.bib)</span><span lang="zh-CN">下载全部论文的 BibTeX（.bib）</span></a>
  </div>
 </section>
 <section id="contact" class="wrap">
@@ -1122,11 +1204,11 @@ dialog .toast{position:absolute;bottom:20%}
  const norm=text=>text.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'\u2010–-]/g,'');
  let filter='all';
  for(const item of items){
-   item.index=norm([$('.paper-main',item).textContent,$('.abstract',item).textContent,$('time',item).textContent,item.dataset.alias,$('.paper-link',item).href,$('.bib',item).content.textContent].join(' '));
+   item.index=norm([$('.paper-main',item).textContent,$('.abstract',item).textContent,$('time, .forthcoming',item).textContent,item.dataset.alias,$('.paper-link',item)?.href || '',$('.bib',item).content.textContent].join(' '));
  }
  function search(){
    const words=norm(q.value.trim()).split(/\s+/);
-   let total=0, counts={all:0,published:0,preprints:0};
+   let total=0, counts=Object.fromEntries(tabs.map(tab=>[tab.dataset.kind,0]));
    for(const item of items){
      const hit=words.every(word=>item.index.includes(word));
      if(hit){counts.all++;counts[item.dataset.type]++}
@@ -1159,9 +1241,9 @@ dialog .toast{position:absolute;bottom:20%}
    describe(menu,t('Menu','导航菜单'));
    for(const b of all('.copy-email')) describe(b,t('Copy email address','复制邮箱地址'));
    for(const item of items){
-     const a=$('.paper-link',item);
+     const a=$('h3',item);
      $('.cite',item).setAttribute('aria-label',t('Cite ','引用 ')+a.textContent);
-     for(const btn of all('#'+item.id+' .actions a'))btn.setAttribute('aria-label',btn.textContent+' · '+a.textContent);
+     for(const btn of all('#'+item.id+' .actions a'))btn.setAttribute('aria-label',btn.classList.contains('series')?t('Book series','丛书主页')+' · Trends in Mathematics':btn.textContent+' · '+a.textContent);
    }
    document.dispatchEvent(new Event('appearance'));
    search();
@@ -1219,7 +1301,7 @@ dialog .toast{position:absolute;bottom:20%}
  let bibUrl;
  for(const b of all('.cite')) b.onclick=()=>{
    const item=b.closest('article'),citation=$('.bib',item).content.textContent;
-   $('#cite-paper').replaceChildren(...Array.from($('.paper-link',item).childNodes,node=>node.cloneNode(true)));
+   $('#cite-paper').replaceChildren(...Array.from($('h3 > :first-child',item).childNodes,node=>node.cloneNode(true)));
    $('#entry').textContent=citation;
    bibUrl=URL.createObjectURL(new Blob([citation+'\n'],{type:'application/x-bibtex;charset=utf-8'}));
    $('#download').href=bibUrl;$('#download').download=item.id+'.bib';
